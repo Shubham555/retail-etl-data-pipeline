@@ -1,0 +1,6 @@
+order_id,product,category,price,quantity,order_date,store_location
+1,Laptop,Electronics,800,1,2024-01-10,Mumbai
+2,Phone,Electronics,500,2,2024-01-11,Pune
+3,Tablet,Electronics,300,1,2024-01-12,Delhi
+4,Laptop,Electronics,800,1,2024-01-13,Pune
+5,Headphones,Accessories,100,3,2024-01-14,Mumbai
